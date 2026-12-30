@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "title": "The Ministry of Unfulfilled Promises",
+      "slug": "the-ministry-of-unfulfilled-promises",
+      "date": "2026-12-24",
+      "category": "Satire",
+      "excerpt": "A satirical work about promises, public life and the distance between words and action.",
+      "body": "This is a published work. Read the full piece on Punocracy.",
+      "external_url": "https://punocracy.com/the-ministry-of-unfulfilled-promises/"
+    },
+    {
+      "title": "The Quiet Turnings of a Young Journey",
+      "slug": "the-quiet-turnings-of-a-young-journey",
+      "date": "2026-01-01",
+      "category": "Creative writing",
+      "excerpt": "A reflective piece recognised with a Notable Mention in the Livigo Writing Competition.",
+      "body": "This is a published work. Read the full piece on Livigo.",
+      "external_url": "https://livigo.com.ng/blog-post.php?s=the-quiet-turnings-of-a-young-journey-"
+    }
+  ]
+}
